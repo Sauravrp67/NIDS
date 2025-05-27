@@ -1,0 +1,5 @@
+Evaluation on 1000000 samples:
+Accuracy: 0.9972
+Precision: 0.8892
+Recall: 0.9985
+F1 Score: 0.9407

@@ -1,0 +1,45 @@
+[{"stream_name":"stderr","time":9.52277485,"data":"/usr/local/lib/python3.11/dist-packages/traitlets/traitlets.py:2915: FutureWarning: --Exporter.preprocessors=[\"nbconvert.preprocessors.ExtractOutputPreprocessor\"] for containers is deprecated in traitlets 5.0. You can pass `--Exporter.preprocessors item` ... multiple times to add items to a list.\n"}
+,{"stream_name":"stderr","time":9.52286894,"data":"  warn(\n"}
+,{"stream_name":"stderr","time":9.593709473,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":12.471487198,"data":"[NbConvertApp] Support files will be in __results___files/\n"}
+,{"stream_name":"stderr","time":12.471782479,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":12.472877681,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":12.47417257,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":12.475056375,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":12.476142243,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":12.476859235,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":12.477854252,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":12.478535959,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":12.47931877,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":12.480277649,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":12.480920269,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":12.4813481,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":12.482083433,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":12.48314196,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":12.483416762,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":12.484167693,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":12.484893866,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":12.485709037,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":12.486246491,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":12.487160244,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":12.488165835,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":12.489069748,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":12.489789667,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":12.490800415,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":12.49177256,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":12.4927739,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":12.493915439,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":12.494646714,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":12.495961612,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":12.496885474,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":12.497862948,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":12.498838987,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":12.499907151,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":12.501308966,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":12.501671459,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":12.502849874,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":12.503850945,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":12.504924333,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":12.505980403,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":12.506829152,"data":"[NbConvertApp] Writing 499268 bytes to __results__.html\n"}
+]
